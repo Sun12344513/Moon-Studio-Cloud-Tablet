@@ -1,0 +1,22 @@
+{
+  "deviceProfileId": "samsung-galaxy-tab-s7-plus-android-13",
+  "model": "Samsung Galaxy Tab S7+",
+  "androidVersion": "13",
+  "apiLevel": 33,
+  "displayWidth": 2800,
+  "displayHeight": 1752,
+  "dpi": 266,
+  "multiTouchMaxPointers": 10,
+  "noKvmPolicyEnforced": true,
+  "tcgAcceleratorFlags": [
+    "-accel",
+    "off"
+  ],
+  "internalWebRtcSignalingPath": "/ws",
+  "adbAutoDiscoveryTargets": [
+    "127.0.0.1:5555",
+    "127.0.0.1:5557"
+  ],
+  "imagesDirectory": "/app/applet/data/runtime/images",
+  "provisionedAt": "2026-11-28T14:30:30.420Z"
+}

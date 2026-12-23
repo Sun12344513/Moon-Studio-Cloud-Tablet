@@ -1,0 +1,603 @@
+{
+  "guests": {
+    "gst_0c0566e28ef276eb": {
+      "guestId": "gst_0c0566e28ef276eb",
+      "displayName": "Guest-DEF6CB1D",
+      "createdAt": 1795702443186,
+      "expiresAt": 1798294443186,
+      "deviceProfileId": "samsung-galaxy-tab-s7-plus-android-13"
+    },
+    "gst_b67d4c143c5e8b3a": {
+      "guestId": "gst_b67d4c143c5e8b3a",
+      "displayName": "Guest-84521EDA",
+      "createdAt": 1795702464790,
+      "expiresAt": 1798294464790,
+      "deviceProfileId": "samsung-galaxy-tab-s7-plus-android-13"
+    },
+    "gst_2495a0ee7021966a": {
+      "guestId": "gst_2495a0ee7021966a",
+      "displayName": "Guest-33F4B1C6",
+      "createdAt": 1795702565765,
+      "expiresAt": 1798294565765,
+      "deviceProfileId": "samsung-galaxy-tab-s7-plus-android-13"
+    },
+    "gst_1621d99c0277fb52": {
+      "guestId": "gst_1621d99c0277fb52",
+      "displayName": "Guest-98C14596",
+      "createdAt": 1795703068204,
+      "expiresAt": 1798295068204,
+      "deviceProfileId": "samsung-galaxy-tab-s7-plus-android-13"
+    },
+    "gst_995773d772e0dbb8": {
+      "guestId": "gst_995773d772e0dbb8",
+      "displayName": "Guest-CAB231E7",
+      "createdAt": 1795703118287,
+      "expiresAt": 1798295118287,
+      "deviceProfileId": "samsung-galaxy-tab-s7-plus-android-13"
+    },
+    "gst_31e7932936e26a2f": {
+      "guestId": "gst_31e7932936e26a2f",
+      "displayName": "Guest-1533A3ED",
+      "createdAt": 1795703635703,
+      "expiresAt": 1798295635703,
+      "deviceProfileId": "samsung-galaxy-tab-s7-plus-android-13"
+    },
+    "gst_c964f46e211cbdf9": {
+      "guestId": "gst_c964f46e211cbdf9",
+      "displayName": "Guest-A643DA74",
+      "createdAt": 1795703696742,
+      "expiresAt": 1798295696742,
+      "deviceProfileId": "samsung-galaxy-tab-s7-plus-android-13"
+    },
+    "gst_5262507a123659b1": {
+      "guestId": "gst_5262507a123659b1",
+      "displayName": "Guest-39E7A61D",
+      "createdAt": 1795705417629,
+      "expiresAt": 1798297417629,
+      "deviceProfileId": "samsung-galaxy-tab-s7-plus-android-13"
+    },
+    "gst_3549d2e44a941d99": {
+      "guestId": "gst_3549d2e44a941d99",
+      "displayName": "Guest-6FC028DC",
+      "createdAt": 1795875739309,
+      "expiresAt": 1798467739309,
+      "deviceProfileId": "samsung-galaxy-tab-s7-plus-android-13"
+    },
+    "gst_1a84da511803776d": {
+      "guestId": "gst_1a84da511803776d",
+      "displayName": "Guest-76B0807D",
+      "createdAt": 1795875776465,
+      "expiresAt": 1798467776465,
+      "deviceProfileId": "samsung-galaxy-tab-s7-plus-android-13"
+    },
+    "gst_ebe9ee6e87f367fc": {
+      "guestId": "gst_ebe9ee6e87f367fc",
+      "displayName": "Guest-6B29BF30",
+      "createdAt": 1795876133281,
+      "expiresAt": 1798468133281,
+      "deviceProfileId": "samsung-galaxy-tab-s7-plus-android-13"
+    },
+    "gst_199dc25f9044b556": {
+      "guestId": "gst_199dc25f9044b556",
+      "displayName": "Guest-02DD2ADA",
+      "createdAt": 1795876178265,
+      "expiresAt": 1798468178265,
+      "deviceProfileId": "samsung-galaxy-tab-s7-plus-android-13"
+    }
+  },
+  "sessions": {
+    "ses_1a0bd01392399aea3f14": {
+      "sessionId": "ses_1a0bd01392399aea3f14",
+      "guestId": "gst_0c0566e28ef276eb",
+      "createdAt": 1795702443186,
+      "lastActiveAt": 1795702443513,
+      "expiresAt": 1798294443186,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.8059.12 Safari/537.36",
+      "revoked": false
+    },
+    "ses_a2a07dcc5b5cfa0b7e72": {
+      "sessionId": "ses_a2a07dcc5b5cfa0b7e72",
+      "guestId": "gst_b67d4c143c5e8b3a",
+      "createdAt": 1795702464790,
+      "lastActiveAt": 1795702477636,
+      "expiresAt": 1798294464790,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.8059.12 Safari/537.36",
+      "revoked": false
+    },
+    "ses_be2fd5cf4ce959f5a789": {
+      "sessionId": "ses_be2fd5cf4ce959f5a789",
+      "guestId": "gst_2495a0ee7021966a",
+      "createdAt": 1795702565765,
+      "lastActiveAt": 1795702566095,
+      "expiresAt": 1798294565765,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.8059.12 Safari/537.36",
+      "revoked": false
+    },
+    "ses_7047db352d7d12f00505": {
+      "sessionId": "ses_7047db352d7d12f00505",
+      "guestId": "gst_1621d99c0277fb52",
+      "createdAt": 1795703068204,
+      "lastActiveAt": 1795703068792,
+      "expiresAt": 1798295068204,
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "revoked": false
+    },
+    "ses_5bd47fdd14d9c983054a": {
+      "sessionId": "ses_5bd47fdd14d9c983054a",
+      "guestId": "gst_995773d772e0dbb8",
+      "createdAt": 1795703118287,
+      "lastActiveAt": 1795703118460,
+      "expiresAt": 1798295118287,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.8059.12 Safari/537.36",
+      "revoked": false
+    },
+    "ses_e50066808ab2de838999": {
+      "sessionId": "ses_e50066808ab2de838999",
+      "guestId": "gst_31e7932936e26a2f",
+      "createdAt": 1795703635703,
+      "lastActiveAt": 1795703635897,
+      "expiresAt": 1798295635703,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.8059.12 Safari/537.36",
+      "revoked": false
+    },
+    "ses_64051f09db5d4c7e60d8": {
+      "sessionId": "ses_64051f09db5d4c7e60d8",
+      "guestId": "gst_c964f46e211cbdf9",
+      "createdAt": 1795703696742,
+      "lastActiveAt": 1795703696884,
+      "expiresAt": 1798295696742,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.8059.12 Safari/537.36",
+      "revoked": false
+    },
+    "ses_b9973890957b82c04495": {
+      "sessionId": "ses_b9973890957b82c04495",
+      "guestId": "gst_5262507a123659b1",
+      "createdAt": 1795705417629,
+      "lastActiveAt": 1795705417841,
+      "expiresAt": 1798297417629,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.8059.12 Safari/537.36",
+      "revoked": false
+    },
+    "ses_4c7d7dafa55503822b98": {
+      "sessionId": "ses_4c7d7dafa55503822b98",
+      "guestId": "gst_3549d2e44a941d99",
+      "createdAt": 1795875739309,
+      "lastActiveAt": 1795875739447,
+      "expiresAt": 1798467739309,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.8059.12 Safari/537.36",
+      "revoked": false
+    },
+    "ses_56a9c220b99ac8e84051": {
+      "sessionId": "ses_56a9c220b99ac8e84051",
+      "guestId": "gst_1a84da511803776d",
+      "createdAt": 1795875776465,
+      "lastActiveAt": 1795875776612,
+      "expiresAt": 1798467776465,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.8059.12 Safari/537.36",
+      "revoked": false
+    },
+    "ses_2ad7403c904336a5b4ab": {
+      "sessionId": "ses_2ad7403c904336a5b4ab",
+      "guestId": "gst_ebe9ee6e87f367fc",
+      "createdAt": 1795876133281,
+      "lastActiveAt": 1795876133413,
+      "expiresAt": 1798468133281,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.8059.12 Safari/537.36",
+      "revoked": false
+    },
+    "ses_28cad56095d872eab465": {
+      "sessionId": "ses_28cad56095d872eab465",
+      "guestId": "gst_199dc25f9044b556",
+      "createdAt": 1795876178265,
+      "lastActiveAt": 1795876178465,
+      "expiresAt": 1798468178265,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.8059.12 Safari/537.36",
+      "revoked": false
+    }
+  },
+  "files": {
+    "gst_0c0566e28ef276eb": [],
+    "gst_b67d4c143c5e8b3a": [
+      {
+        "fileId": "fil_400865b6d927613a",
+        "guestId": "gst_b67d4c143c5e8b3a",
+        "originalName": "hello-moon.txt",
+        "mimeType": "text/plain",
+        "detectedType": "text/plain",
+        "sizeBytes": 47,
+        "uploadedAt": 1795702471540
+      }
+    ],
+    "gst_2495a0ee7021966a": [
+      {
+        "fileId": "fil_9cac230685e8f9d5",
+        "guestId": "gst_2495a0ee7021966a",
+        "originalName": "hello-moon.txt",
+        "mimeType": "text/plain",
+        "detectedType": "text/plain",
+        "sizeBytes": 47,
+        "uploadedAt": 1795702570980
+      }
+    ],
+    "gst_1621d99c0277fb52": [],
+    "gst_995773d772e0dbb8": [],
+    "gst_31e7932936e26a2f": [],
+    "gst_c964f46e211cbdf9": [],
+    "gst_5262507a123659b1": [],
+    "gst_3549d2e44a941d99": [],
+    "gst_1a84da511803776d": [],
+    "gst_ebe9ee6e87f367fc": [],
+    "gst_199dc25f9044b556": []
+  },
+  "activities": {
+    "gst_0c0566e28ef276eb": [
+      {
+        "id": "act_df23ddd8f495",
+        "timestamp": 1795702443187,
+        "category": "session",
+        "action": "Guest session provisioned",
+        "detail": "Isolated Samsung Galaxy Tab S7+ workspace created for Guest-DEF6CB1D (30-day lifetime).",
+        "status": "ok"
+      }
+    ],
+    "gst_b67d4c143c5e8b3a": [
+      {
+        "id": "act_131136bae079",
+        "timestamp": 1795702464791,
+        "category": "session",
+        "action": "Guest session provisioned",
+        "detail": "Isolated Samsung Galaxy Tab S7+ workspace created for Guest-84521EDA (30-day lifetime).",
+        "status": "ok"
+      },
+      {
+        "id": "act_6396b804a452",
+        "timestamp": 1795702471541,
+        "category": "file",
+        "action": "Uploaded file",
+        "detail": "hello-moon.txt (text/plain)",
+        "status": "ok"
+      },
+      {
+        "id": "act_3c595a327257",
+        "timestamp": 1795702474580,
+        "category": "stream",
+        "action": "Updated performance mode",
+        "detail": "Switched streaming profile to low_bandwidth.",
+        "status": "ok"
+      },
+      {
+        "id": "act_e1953e60875b",
+        "timestamp": 1795702474605,
+        "category": "stream",
+        "action": "Changed performance mode",
+        "detail": "Selected low_bandwidth streaming configuration",
+        "status": "ok"
+      }
+    ],
+    "gst_2495a0ee7021966a": [
+      {
+        "id": "act_148e8b7faaa7",
+        "timestamp": 1795702565767,
+        "category": "session",
+        "action": "Guest session provisioned",
+        "detail": "Isolated Samsung Galaxy Tab S7+ workspace created for Guest-33F4B1C6 (30-day lifetime).",
+        "status": "ok"
+      },
+      {
+        "id": "act_25a84ae73ecf",
+        "timestamp": 1795702570980,
+        "category": "file",
+        "action": "Uploaded file",
+        "detail": "hello-moon.txt (text/plain)",
+        "status": "ok"
+      }
+    ],
+    "gst_1621d99c0277fb52": [
+      {
+        "id": "act_7f4f50bb73cc",
+        "timestamp": 1795703068204,
+        "category": "session",
+        "action": "Guest session provisioned",
+        "detail": "Isolated Samsung Galaxy Tab S7+ workspace created for Guest-98C14596 (30-day lifetime).",
+        "status": "ok"
+      }
+    ],
+    "gst_995773d772e0dbb8": [
+      {
+        "id": "act_105274792a71",
+        "timestamp": 1795703118288,
+        "category": "session",
+        "action": "Guest session provisioned",
+        "detail": "Isolated Samsung Galaxy Tab S7+ workspace created for Guest-CAB231E7 (30-day lifetime).",
+        "status": "ok"
+      }
+    ],
+    "gst_31e7932936e26a2f": [
+      {
+        "id": "act_807ef83a9a76",
+        "timestamp": 1795703635705,
+        "category": "session",
+        "action": "Guest session provisioned",
+        "detail": "Isolated Samsung Galaxy Tab S7+ workspace created for Guest-1533A3ED (30-day lifetime).",
+        "status": "ok"
+      }
+    ],
+    "gst_c964f46e211cbdf9": [
+      {
+        "id": "act_ac177289f776",
+        "timestamp": 1795703696743,
+        "category": "session",
+        "action": "Guest session provisioned",
+        "detail": "Isolated Samsung Galaxy Tab S7+ workspace created for Guest-A643DA74 (30-day lifetime).",
+        "status": "ok"
+      }
+    ],
+    "gst_5262507a123659b1": [
+      {
+        "id": "act_db54500e9b90",
+        "timestamp": 1795705417631,
+        "category": "session",
+        "action": "Guest session provisioned",
+        "detail": "Isolated Samsung Galaxy Tab S7+ workspace created for Guest-39E7A61D (30-day lifetime).",
+        "status": "ok"
+      }
+    ],
+    "gst_3549d2e44a941d99": [
+      {
+        "id": "act_ead4bf0305ae",
+        "timestamp": 1795875739310,
+        "category": "session",
+        "action": "Guest session provisioned",
+        "detail": "Isolated Samsung Galaxy Tab S7+ workspace created for Guest-6FC028DC (30-day lifetime).",
+        "status": "ok"
+      }
+    ],
+    "gst_1a84da511803776d": [
+      {
+        "id": "act_5e47cdb23b72",
+        "timestamp": 1795875776466,
+        "category": "session",
+        "action": "Guest session provisioned",
+        "detail": "Isolated Samsung Galaxy Tab S7+ workspace created for Guest-76B0807D (30-day lifetime).",
+        "status": "ok"
+      }
+    ],
+    "gst_ebe9ee6e87f367fc": [
+      {
+        "id": "act_1aba8df615b5",
+        "timestamp": 1795876133283,
+        "category": "session",
+        "action": "Guest session provisioned",
+        "detail": "Isolated Samsung Galaxy Tab S7+ workspace created for Guest-6B29BF30 (30-day lifetime).",
+        "status": "ok"
+      }
+    ],
+    "gst_199dc25f9044b556": [
+      {
+        "id": "act_ef6ec694eb47",
+        "timestamp": 1795876178266,
+        "category": "session",
+        "action": "Guest session provisioned",
+        "detail": "Isolated Samsung Galaxy Tab S7+ workspace created for Guest-02DD2ADA (30-day lifetime).",
+        "status": "ok"
+      }
+    ]
+  },
+  "logs": {
+    "gst_0c0566e28ef276eb": [
+      {
+        "id": "log_cbc9b2396462",
+        "timestamp": 1795702443188,
+        "level": "INFO",
+        "source": "auth",
+        "message": "Provisioned isolated guest account gst_0c0566e28ef276eb with session ses_1a0bd01392399aea3f14; server-side expiry set to 2026-12-26T14:14:03.186Z."
+      }
+    ],
+    "gst_b67d4c143c5e8b3a": [
+      {
+        "id": "log_202c536aea5a",
+        "timestamp": 1795702464791,
+        "level": "INFO",
+        "source": "auth",
+        "message": "Provisioned isolated guest account gst_b67d4c143c5e8b3a with session ses_a2a07dcc5b5cfa0b7e72; server-side expiry set to 2026-12-26T14:14:24.790Z."
+      },
+      {
+        "id": "log_cf06838b380e",
+        "timestamp": 1795702471285,
+        "level": "INFO",
+        "source": "touch",
+        "message": "Emergency touch release executed: all active Android touch pointers cleared."
+      },
+      {
+        "id": "log_8b4a2277ffca",
+        "timestamp": 1795702471541,
+        "level": "INFO",
+        "source": "storage",
+        "message": "Stored hello-moon.txt (47 bytes, verified text/plain)."
+      }
+    ],
+    "gst_2495a0ee7021966a": [
+      {
+        "id": "log_d92b3c8dfc36",
+        "timestamp": 1795702565767,
+        "level": "INFO",
+        "source": "auth",
+        "message": "Provisioned isolated guest account gst_2495a0ee7021966a with session ses_be2fd5cf4ce959f5a789; server-side expiry set to 2026-12-26T14:16:05.765Z."
+      },
+      {
+        "id": "log_bf8de70e7f17",
+        "timestamp": 1795702570981,
+        "level": "INFO",
+        "source": "storage",
+        "message": "Stored hello-moon.txt (47 bytes, verified text/plain)."
+      }
+    ],
+    "gst_1621d99c0277fb52": [
+      {
+        "id": "log_af983b3f31d6",
+        "timestamp": 1795703068205,
+        "level": "INFO",
+        "source": "auth",
+        "message": "Provisioned isolated guest account gst_1621d99c0277fb52 with session ses_7047db352d7d12f00505; server-side expiry set to 2026-12-26T14:24:28.204Z."
+      }
+    ],
+    "gst_995773d772e0dbb8": [
+      {
+        "id": "log_d1b7c1416e1f",
+        "timestamp": 1795703118289,
+        "level": "INFO",
+        "source": "auth",
+        "message": "Provisioned isolated guest account gst_995773d772e0dbb8 with session ses_5bd47fdd14d9c983054a; server-side expiry set to 2026-12-26T14:25:18.287Z."
+      }
+    ],
+    "gst_31e7932936e26a2f": [
+      {
+        "id": "log_d2611591089c",
+        "timestamp": 1795703635705,
+        "level": "INFO",
+        "source": "auth",
+        "message": "Provisioned isolated guest account gst_31e7932936e26a2f with session ses_e50066808ab2de838999; server-side expiry set to 2026-12-26T14:33:55.703Z."
+      }
+    ],
+    "gst_c964f46e211cbdf9": [
+      {
+        "id": "log_cd4813c43ebc",
+        "timestamp": 1795703696744,
+        "level": "INFO",
+        "source": "auth",
+        "message": "Provisioned isolated guest account gst_c964f46e211cbdf9 with session ses_64051f09db5d4c7e60d8; server-side expiry set to 2026-12-26T14:34:56.742Z."
+      }
+    ],
+    "gst_5262507a123659b1": [
+      {
+        "id": "log_999b9cb384c6",
+        "timestamp": 1795705417632,
+        "level": "INFO",
+        "source": "auth",
+        "message": "Provisioned isolated guest account gst_5262507a123659b1 with session ses_b9973890957b82c04495; server-side expiry set to 2026-12-26T15:03:37.629Z."
+      }
+    ],
+    "gst_3549d2e44a941d99": [
+      {
+        "id": "log_11541e096915",
+        "timestamp": 1795875739310,
+        "level": "INFO",
+        "source": "auth",
+        "message": "Provisioned isolated guest account gst_3549d2e44a941d99 with session ses_4c7d7dafa55503822b98; server-side expiry set to 2026-12-28T14:22:19.309Z."
+      }
+    ],
+    "gst_1a84da511803776d": [
+      {
+        "id": "log_be302df487a7",
+        "timestamp": 1795875776467,
+        "level": "INFO",
+        "source": "auth",
+        "message": "Provisioned isolated guest account gst_1a84da511803776d with session ses_56a9c220b99ac8e84051; server-side expiry set to 2026-12-28T14:22:56.465Z."
+      }
+    ],
+    "gst_ebe9ee6e87f367fc": [
+      {
+        "id": "log_9dc949ecaf7a",
+        "timestamp": 1795876133283,
+        "level": "INFO",
+        "source": "auth",
+        "message": "Provisioned isolated guest account gst_ebe9ee6e87f367fc with session ses_2ad7403c904336a5b4ab; server-side expiry set to 2026-12-28T14:28:53.281Z."
+      }
+    ],
+    "gst_199dc25f9044b556": [
+      {
+        "id": "log_5d49312bb9e0",
+        "timestamp": 1795876178266,
+        "level": "INFO",
+        "source": "auth",
+        "message": "Provisioned isolated guest account gst_199dc25f9044b556 with session ses_28cad56095d872eab465; server-side expiry set to 2026-12-28T14:29:38.265Z."
+      }
+    ]
+  },
+  "prefs": {
+    "gst_0c0566e28ef276eb": {
+      "performanceMode": "balanced",
+      "brightness": 80,
+      "volume": 65,
+      "rotation": 0,
+      "clipboardText": ""
+    },
+    "gst_b67d4c143c5e8b3a": {
+      "performanceMode": "low_bandwidth",
+      "brightness": 80,
+      "volume": 65,
+      "rotation": 0,
+      "clipboardText": ""
+    },
+    "gst_2495a0ee7021966a": {
+      "performanceMode": "balanced",
+      "brightness": 80,
+      "volume": 65,
+      "rotation": 0,
+      "clipboardText": ""
+    },
+    "gst_1621d99c0277fb52": {
+      "performanceMode": "balanced",
+      "brightness": 80,
+      "volume": 65,
+      "rotation": 0,
+      "clipboardText": ""
+    },
+    "gst_995773d772e0dbb8": {
+      "performanceMode": "balanced",
+      "brightness": 80,
+      "volume": 65,
+      "rotation": 0,
+      "clipboardText": ""
+    },
+    "gst_31e7932936e26a2f": {
+      "performanceMode": "balanced",
+      "brightness": 80,
+      "volume": 65,
+      "rotation": 0,
+      "clipboardText": ""
+    },
+    "gst_c964f46e211cbdf9": {
+      "performanceMode": "balanced",
+      "brightness": 80,
+      "volume": 65,
+      "rotation": 0,
+      "clipboardText": ""
+    },
+    "gst_5262507a123659b1": {
+      "performanceMode": "balanced",
+      "brightness": 80,
+      "volume": 65,
+      "rotation": 0,
+      "clipboardText": ""
+    },
+    "gst_3549d2e44a941d99": {
+      "performanceMode": "balanced",
+      "brightness": 80,
+      "volume": 65,
+      "rotation": 0,
+      "clipboardText": ""
+    },
+    "gst_1a84da511803776d": {
+      "performanceMode": "balanced",
+      "brightness": 80,
+      "volume": 65,
+      "rotation": 0,
+      "clipboardText": ""
+    },
+    "gst_ebe9ee6e87f367fc": {
+      "performanceMode": "balanced",
+      "brightness": 80,
+      "volume": 65,
+      "rotation": 0,
+      "clipboardText": ""
+    },
+    "gst_199dc25f9044b556": {
+      "performanceMode": "balanced",
+      "brightness": 80,
+      "volume": 65,
+      "rotation": 0,
+      "clipboardText": ""
+    }
+  }
+}

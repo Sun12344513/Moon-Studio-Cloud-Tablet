@@ -1,0 +1,17 @@
+{
+  "appName": "Moon Studio",
+  "appEnv": "production",
+  "guestAccountEnabled": true,
+  "guestExpirationDays": 30,
+  "loginEnabled": false,
+  "registrationEnabled": false,
+  "deviceName": "Samsung Galaxy Tab S7+",
+  "androidVersion": "13",
+  "streamingEnabled": true,
+  "streamingMode": "adaptive",
+  "streamingDefaultQuality": "balanced",
+  "fileUploadEnabled": true,
+  "screenRecordingEnabled": true,
+  "multiTouchEnabled": true,
+  "operatingMode": "default_mode"
+}

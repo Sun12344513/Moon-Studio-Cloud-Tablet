@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #070B14;
+    color: #F5F7FB;
+    font-family: var(--font-sans);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes moon-shake-x {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  15% { transform: translate3d(calc(var(--shake-px, 8px) * -1), calc(var(--shake-px, 8px) * 0.35), 0) rotate(calc(var(--shake-deg, 1deg) * -1)); }
+  30% { transform: translate3d(var(--shake-px, 8px), calc(var(--shake-px, 8px) * -0.45), 0) rotate(var(--shake-deg, 1deg)); }
+  45% { transform: translate3d(calc(var(--shake-px, 8px) * -0.85), calc(var(--shake-px, 8px) * -0.3), 0) rotate(calc(var(--shake-deg, 1deg) * -0.7)); }
+  60% { transform: translate3d(calc(var(--shake-px, 8px) * 0.75), calc(var(--shake-px, 8px) * 0.4), 0) rotate(calc(var(--shake-deg, 1deg) * 0.6)); }
+  75% { transform: translate3d(calc(var(--shake-px, 8px) * -0.5), calc(var(--shake-px, 8px) * 0.2), 0) rotate(calc(var(--shake-deg, 1deg) * -0.4)); }
+  90% { transform: translate3d(calc(var(--shake-px, 8px) * 0.3), calc(var(--shake-px, 8px) * -0.2), 0) rotate(calc(var(--shake-deg, 1deg) * 0.2)); }
+}
+
+.animate-screen-shake {
+  animation: moon-shake-x 0.34s cubic-bezier(0.36, 0.07, 0.19, 0.97) infinite;
+  will-change: transform;
+}
+
+/* Custom subtle dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070B14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #24314B;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334669;
+}

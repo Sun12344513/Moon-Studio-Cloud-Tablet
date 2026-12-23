@@ -1,0 +1,6 @@
+{
+  "name": "Moon Studio",
+  "description": "Cloud Android 13 tablet streaming and remote control platform powered by Samsung Galaxy Tab S7+ architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
